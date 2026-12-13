@@ -1,0 +1,247 @@
+=== Resident Evil 7: Biohazard (Project Biohazard) Diagnostic Header ===
+App: v0.3.5 (code 15, Lazy JIT re2jit-v4)
+Device: realme RMX5061 (Android 15 / API 35 / SoC MT6989)
+Launcher Settings: res=540 aspect=full interlaced=auto gpuprof=false fq=1 tbdrSafe=true dxvk=1.9.2 async=off vram=2048 rumble=3 preset=low fps=30 driver=custom:drv_1797150095292 touch=auto hud=false turbo=false perf=true cpu=6 shaders=2
+Custom Vulkan Driver: PanVK Mali Bifrost and Valhall (kbase) (Mesa 27.0.0-devel-58f2c55) (/data/user/0/ch.plum.re7recomp/files/drivers/drv_1797150095292/libvulkan_panfrost.so)
+GPU: Mali-G720-Immortalis MC12
+Vulkan driver: Custom 'PanVK Mali Bifrost and Valhall (kbase) (Mesa 27.0.0-devel-58f2c55)' (/data/user/0/ch.plum.re7recomp/files/drivers/drv_1797150095292/libvulkan_panfrost.so, gpu='Mali-G720-Immortalis MC12')
+Render: 960x436 | Preset: low | FPS: 30 | JIT: re2jit-v4
+GameDir: /storage/emulated/0/Android/data/ch.plum.re7recomp/files/game
+JIT Cache: AOT=0 MiB, Overlay=132 MiB
+=================================================
+[+00:00.000] [dxvk-loader] loaded DXVK backend: 1.9.2 (code=0x77f8a05000..0x77f8cfc210)
+[+00:00.023] [diag] GPU: Mali-G720-Immortalis MC12 | DXVK: 1.9.2 | Async: off | VRAM: 2048 | Rumble: 3
+[+00:00.023] [diag] Vulkan driver: Custom 'PanVK Mali Bifrost and Valhall (kbase) (Mesa 27.0.0-devel-58f2c55)' (/data/user/0/ch.plum.re7recomp/files/drivers/drv_1797150095292/libvulkan_panfrost.so, gpu='Mali-G720-Immortalis MC12')
+[+00:00.023] [diag] Render: 960x436 | Preset: low | FPS cap: 30 | FrameQ: 1 | TbdrSafe: on | CPU: auto | Shaders: 2 | Interlaced: auto | Telemetry: on | GpuProf: off | HUD: off | Turbo: off | JIT: re2jit-v4
+[+00:00.023] [diag] Game: /storage/emulated/0/Android/data/ch.plum.re7recomp/files/game | User: /storage/emulated/0/Android/data/ch.plum.re7recomp/files/user | Saves: /storage/emulated/0/Android/media/ch.plum.re7recomp/saves
+[+00:00.023] [android] surface 0x79873d5810
+[+00:00.240] [mod] re7                      0x140000000-0x14877c000 entry 0x143cea04c tls 0 imports 519
+[+00:00.240] [mod] 1 modules, 0 imports bound between modules, 519 to host functions (0 not implemented)
+[+00:00.240] [cpu] reporting 4/8 logical CPUs (big.LITTLE perf cores >=50% of 1024)
+[+00:00.821] [jit] Lazy JIT ready (1 PE images, 35895 cached functions from /storage/emulated/0/Android/data/ch.plum.re7recomp/files/user/jit_cache)
+[+00:00.821] [run] entry 0x143cea04c
+[+00:00.827] [d3dkmt] reporting dedicated VRAM budget: 2048 MiB
+[+00:00.942] [user32] CreateWindowExW via 960x436 style 0xca0000 -> 0x10010
+[+00:00.942] [user32] ShowWindow(0x10010, 1)
+[+00:00.942] [user32] activate 0x10010 (960x436)
+[+00:02.559] [steam] SteamAPI_Init -> 1
+[+00:02.559] [steam] interface SteamClient017 -> fake
+[+00:02.559] [steam] interface SteamUser019 -> fake
+[+00:02.559] [steam] interface SteamFriends015 -> fake
+[+00:02.559] [steam] interface SteamUtils008 -> fake
+[+00:02.559] [steam] interface SteamMatchMaking009 -> fake
+[+00:02.559] [steam] interface SteamMatchMakingServers002 -> fake
+[+00:02.560] [steam] interface STEAMUSERSTATS_INTERFACE_VERSION011 -> fake
+[+00:02.560] [steam] interface STEAMAPPS_INTERFACE_VERSION008 -> fake
+[+00:02.560] [steam] interface SteamNetworking005 -> fake
+[+00:02.560] [steam] interface STEAMREMOTESTORAGE_INTERFACE_VERSION013 -> fake
+[+00:02.560] [steam] interface STEAMSCREENSHOTS_INTERFACE_VERSION002 -> fake
+[+00:02.560] [steam] interface STEAMHTTP_INTERFACE_VERSION002 -> fake
+[+00:02.561] [steam] interface STEAMUNIFIEDMESSAGES_INTERFACE_VERSION001 -> fake
+[+00:02.561] [steam] interface SteamController003 -> fake
+[+00:02.561] [steam] interface STEAMUGC_INTERFACE_VERSION008 -> fake
+[+00:02.561] [steam] interface STEAMAPPLIST_INTERFACE_VERSION001 -> fake
+[+00:02.562] [steam] interface STEAMMUSIC_INTERFACE_VERSION001 -> fake
+[+00:02.562] [steam] interface STEAMMUSICREMOTE_INTERFACE_VERSION001 -> fake
+[+00:02.562] [steam] SteamClient017#30 -> 0
+[+00:02.562] [steam] STEAMAPPS_INTERFACE_VERSION008#4 -> 0x781007cb65
+[+00:02.562] [steam] SteamUtils008#23 -> 0
+[+00:02.562] [steam] SteamUser019#2 -> 0x77df2eeb40 (CSteamID)
+[+00:03.084] [d3d11] D3D11CreateDevice(adapter 0x0, driver 1, flags 0, 1 levels) -> 0, feature level 0xb000
+[+00:03.084] [d3d11] device created from 0x1425f9c4e 0x142251859 0x148238300 0x147f5add0 0x1421f7ae3 0x1422513ff 0x1421f7ae3 0x142251859
+[+00:03.084] [d3d11] vtable slots: ClearDSV 53 MinLOD 55/56, adapter desc 8/10/11/18, output desc 7/27
+[+00:03.084] [dxvk] GetAdapterLUID: native stub
+[+00:03.084] [dxvk] 068346e8-aaec-4b84-add7-137f513f77a1
+[+00:03.084] [dxvk] ae02eedb-c735-4690-8d52-5a8dc20213aa
+[+00:03.084] [dxvk] bb2c6faa-b5fb-4082-8e6b-388b8cfa90e1
+[+00:03.084] [dxvk] 3c8d99d1-4fbf-4181-a82c-af66bf7bd24e
+[+00:03.084] [dxvk] 29038f61-3839-4626-91fd-086879011a05
+[+00:03.084] [dxvk] 790a45f7-0d42-4876-983a-0a55cfe6f4aa
+[+00:03.084] [dxvk] 310d36a0-d2e7-4c0a-aa04-6a9d23b8886a
+[+00:03.084] [dxvk] bb2c6faa-b5fb-4082-8e6b-388b8cfa90e1
+[+00:03.084] [dxvk] bb2c6faa-b5fb-4082-8e6b-388b8cfa90e1
+[+00:03.084] [dxvk] bb2c6faa-b5fb-4082-8e6b-388b8cfa90e1
+[+00:03.084] [dxvk] bb2c6faa-b5fb-4082-8e6b-388b8cfa90e1
+[+00:03.084] [dxvk] 068346e8-aaec-4b84-add7-137f513f77a1
+[+00:03.084] [dxvk] bb2c6faa-b5fb-4082-8e6b-388b8cfa90e1 (further identical messages suppressed)
+[+00:03.094] [dxvk] 068346e8-aaec-4b84-add7-137f513f77a1
+[+00:03.094] [dxvk] ae02eedb-c735-4690-8d52-5a8dc20213aa
+[+00:03.098] [dxvk] 3c8d99d1-4fbf-4181-a82c-af66bf7bd24e
+[+00:03.098] [dxvk] 29038f61-3839-4626-91fd-086879011a05
+[+00:03.098] [dxvk] 790a45f7-0d42-4876-983a-0a55cfe6f4aa
+[+00:03.098] [dxvk] 310d36a0-d2e7-4c0a-aa04-6a9d23b8886a
+[+00:03.124] [dxvk] 3c8d99d1-4fbf-4181-a82c-af66bf7bd24e
+[+00:03.124] [dxvk] 29038f61-3839-4626-91fd-086879011a05
+[+00:03.124] [dxvk] 50c83a1c-e072-4c48-87b0-3630fa36a6d0
+[+00:03.124] [dxvk] 7b7166ec-21c7-44ae-b21a-c9ae321ae369
+[+00:03.331] [user32] ShowWindow(0x10010, 5)
+[+00:03.363] [dinput8] DirectInput8Create -> stub IDirectInput8 (XInput active)
+[+00:03.364] [com] CoCreateInstance(4590F811-1D3A-11D0-891F-00AA004B2E24) refused
+[+00:03.402] [mod] LoadLibrary hkCompatFormats.dll -> not available
+[+00:03.426] [dxvk] 3c8d99d1-4fbf-4181-a82c-af66bf7bd24e
+[+00:03.426] [dxvk] 29038f61-3839-4626-91fd-086879011a05
+[+00:03.426] [dxgi] CreateSwapChain 1920x1080 fmt 28, 3 buffers, effect 2, flags 0, windowed 1, hwnd 0x10010
+[+00:03.442] [dxvk] 3c8d99d1-4fbf-4181-a82c-af66bf7bd24e
+[+00:03.442] [dxvk] 29038f61-3839-4626-91fd-086879011a05
+[+00:03.442] [dxvk] 790a45f7-0d42-4876-983a-0a55cfe6f4aa
+[+00:03.442] [dxvk] 310d36a0-d2e7-4c0a-aa04-6a9d23b8886a
+[+00:03.442] [dxvk] DXGI: MakeWindowAssociation: Ignoring flags
+[+00:03.442] [dxvk] 3c8d99d1-4fbf-4181-a82c-af66bf7bd24e (further identical messages suppressed)
+[+00:03.476] [steam] RemoteStorage #13(./win64_save/data00-128.bin) -> 0
+[+00:03.476] [steam] STEAMREMOTESTORAGE_INTERFACE_VERSION013#13 -> 0
+[+00:03.477] [dxvk] 50c83a1c-e072-4c48-87b0-3630fa36a6d0
+[+00:03.477] [dxvk] 790a45f7-0d42-4876-983a-0a55cfe6f4aa
+[+00:03.477] [dxvk] 310d36a0-d2e7-4c0a-aa04-6a9d23b8886a
+[+00:03.480] [xinput] pad 0 polled (connected=1)
+[+00:03.480] [user32] cursor shown (show 0, null 0, clip 0)
+[+00:03.484] [dxvk] 29038f61-3839-4626-91fd-086879011a05 (further identical messages suppressed)
+[+00:03.507] [steam] STEAMREMOTESTORAGE_INTERFACE_VERSION013#15 -> 0xdf34
+[+00:03.508] [dxgi] frame pacer active: 30 fps (33.33 ms)
+[+00:03.509] [dxgi] 1 presents
+[+00:03.509] [dxgi] ResizeBuffers(3, 960x436, fmt 28, flags 0x2)
+[+00:03.509] [dxgi] ResizeBuffers(3, 1920x1080, fmt 28, flags 0x2)
+[+00:03.511] [steam] RemoteStorage FileRead(./win64_save/data00-1.bin, 57140 B) -> 57140
+[+00:03.511] [steam] STEAMREMOTESTORAGE_INTERFACE_VERSION013#1 -> 0xdf34
+[+00:03.523] [dxvk] hp: Qualcomm Adreno guard skipping mega compute shader CS_cfb59dcc5eedd45fd0e0d1b10068f820346c484a (2232 B)
+[+00:03.524] [steam] RemoteStorage FileRead(./win64_save/data000.bin, 78068 B) -> 78068
+[+00:03.530] [adpf] session active (tid=21000, target=33.33 ms)
+[+00:03.542] [dxgi] ResizeBuffers(3, 960x436, fmt 28, flags 0x2)
+[+00:03.555] [dxgi] ResizeBuffers(3, 1920x1080, fmt 28, flags 0x2)
+[+00:03.571] [dxvk] 790a45f7-0d42-4876-983a-0a55cfe6f4aa
+[+00:03.571] [dxvk] 310d36a0-d2e7-4c0a-aa04-6a9d23b8886a
+[+00:03.747] [wasapi] MMDeviceEnumerator created
+[+00:03.747] [xaudio2.9] XAudio2Create -> 0x7810bf5ce0
+[+00:03.747] [xaudio2.9] CreateMasteringVoice (2 ch, 48000 Hz)
+[+00:03.747] [xaudio2] CreateSourceVoice 2 ch 48000 Hz 32-bit float cb=0x77c5dc4cb0
+[+00:03.793] [android] audio opened: driver=AAudio dev=48000Hz 2ch frames=1024 (req=48000Hz 2ch) ll=1
+[+00:03.793] [xaudio2] mixer thread started (48000 Hz stereo, sink SDL3, dev_frames 1024, target_q 5120)
+[+00:06.809] [dxgi] 100 presents
+[+00:07.309] [dxgi] ResizeBuffers(3, 960x436, fmt 28, flags 0x2)
+[+00:07.432] [steam] STEAMUSERSTATS_INTERFACE_VERSION011#0 -> 0
+[+00:07.479] [steam] RemoteStorage FileRead(./win64_save/data00-1.bin, 57140 B) -> 57140
+[+00:07.486] [steam] STEAMREMOTESTORAGE_INTERFACE_VERSION013#16 -> 0x6b1e55f4
+[+00:07.516] [steam] RemoteStorage FileRead(./win64_save/data000.bin, 78068 B) -> 78068
+[+00:07.520] [dxgi] ResizeBuffers(3, 1920x1080, fmt 28, flags 0x2)
+[+00:07.590] [dxvk] 790a45f7-0d42-4876-983a-0a55cfe6f4aa (further identical messages suppressed)
+[+00:07.590] [dxvk] 310d36a0-d2e7-4c0a-aa04-6a9d23b8886a (further identical messages suppressed)
+[+00:07.590] [d3d11] render-target change: DXVK default
+[+00:07.590] [steam] STEAMAPPS_INTERFACE_VERSION008#10 -> 0
+[+00:07.590] [dxvk] 50c83a1c-e072-4c48-87b0-3630fa36a6d0
+[+00:07.590] [dxvk] 7b7166ec-21c7-44ae-b21a-c9ae321ae369
+[+00:07.590] [dxvk] 068346e8-aaec-4b84-add7-137f513f77a1
+[+00:07.590] [dxvk] ae02eedb-c735-4690-8d52-5a8dc20213aa
+[+00:07.590] [dxvk] hp: Qualcomm Adreno guard skipping mega compute shader CS_cecafd524f478b9f8789afaef713e02d940ff01f (1228 B)
+[+00:07.590] [dxvk] hp: Qualcomm Adreno guard skipping mega compute shader CS_9024e5320ed4622a06eaa0425df4f8d0fbf9e21c (956 B)
+[+00:07.590] [dxvk] hp: Qualcomm Adreno guard skipping mega compute shader CS_9baabe509a071639e62c31adaecf7fbf7d2899f2 (3760 B)
+[+00:07.613] [dxvk] hp: Qualcomm Adreno guard skipping mega compute shader CS_4a32168192890f66a27a0c214c3c267fe0d7be85 (25628 B)
+[+00:07.614] [dxvk] hp: Qualcomm Adreno guard skipping mega compute shader CS_c0b70940cf0be43b537c481ca3436158f2445206 (4684 B)
+[+00:07.614] [dxvk] hp: Qualcomm Adreno guard skipping mega compute shader CS_358bbe27b67ad8a3b5a4139c2a509c224cd9f05e (74260 B)
+[+00:07.614] [dxvk] hp: Qualcomm Adreno guard skipping mega compute shader CS_13ddf52e8d024f8130a580c9d23e84f8b831f1f3 (4048 B)
+[+00:07.614] [dxvk] hp: Qualcomm Adreno guard skipping mega compute shader CS_d2d83e8c4d87f19c79f5fee2958b4355b905200e (5440 B)
+[+00:07.614] [dxvk] hp: Qualcomm Adreno guard skipping mega compute shader CS_e7af32602a722f265750db2b60aae66e7a2c7081 (5132 B)
+[+00:07.651] [spike] f116 dt=342.5ms pres=60.9ms sync=0 | gp=0(0.0ms) cp=0(0.0ms) susp=0(0.0ms)
+[+00:08.818] [stutter] 150f sync=0 p50=33.3 p95=33.3 p99=33.5 max=342.5 ms | <20:0 20-30:0 30-45:149 45-80:0 80-150:0 >150:1 | gp=13(55ms) cp=10(19ms) susp=0(0ms)
+[+00:09.690] [steam] RemoteStorage FileRead(./win64_save/data00-1.bin, 57140 B) -> 57140
+[+00:09.696] [steam] RemoteStorage FileRead(./win64_save/data000.bin, 78068 B) -> 78068
+[+00:09.719] [dxvk] 50c83a1c-e072-4c48-87b0-3630fa36a6d0
+[+00:09.927] [steam] RemoteStorage FileRead(./win64_save/data00-1.bin, 57140 B) -> 57140
+[+00:09.948] [steam] RemoteStorage FileRead(./win64_save/data000.bin, 78068 B) -> 78068
+[+00:10.040] [spike] f182 dt=222.7ms pres=0.1ms sync=0 | gp=0(0.0ms) cp=0(0.0ms) susp=0(0.0ms)
+[+00:10.135] [steam] RemoteStorage FileRead(./win64_save/data00-1.bin, 57140 B) -> 57140
+[+00:11.495] [steam] RemoteStorage FileRead(./win64_save/data00-1.bin, 57140 B) -> 57140
+[+00:11.500] [steam] RemoteStorage FileRead(./win64_save/data000.bin, 78068 B) -> 78068
+[+00:13.575] [spike] f286 dt=100.8ms pres=0.5ms sync=0 | gp=0(0.0ms) cp=0(0.0ms) susp=0(0.0ms)
+[+00:13.644] [spike] f287 dt=68.9ms pres=0.2ms sync=0 | gp=0(0.0ms) cp=0(0.0ms) susp=0(0.0ms)
+[+00:13.746] [spike] f288 dt=102.8ms pres=0.1ms sync=0 | gp=0(0.0ms) cp=0(0.0ms) susp=0(0.0ms)
+[+00:13.795] [xaudio2] last 10.0s: peak 0.163 frames 481280 (48.1kHz) cbs 470 q 0..5120 qlow 7 underruns 0
+[+00:14.180] [stutter] 150f sync=0 p50=33.3 p95=33.6 p99=102.8 max=222.7 ms | <20:1 20-30:0 30-45:144 45-80:2 80-150:2 >150:1 | gp=0(0ms) cp=0(0ms) susp=0(0ms)
+[+00:14.180] [dxgi] 28.1 fps
+[+00:17.832] [dxvk] hp: Qualcomm Adreno guard skipping mega compute shader CS_88c8a53faaef308449ed7f6e69dd5cc381afc858 (5808 B)
+[+00:17.832] [spike] f362 dt=1652.6ms pres=0.1ms sync=0 | gp=0(0.0ms) cp=0(0.0ms) susp=0(0.0ms)
+[+00:18.153] [spike] f363 dt=320.7ms pres=0.1ms sync=0 | gp=3(53.4ms) cp=0(0.0ms) susp=0(0.0ms)
+[+00:18.458] [mf-codec] reader 0x780432eb00: buffered 61.12 MiB from IStream (hdr=3026b275 '.f..')
+[+00:18.490] [mf-codec] reader 0x780432eb00 setDataSourceFd failed (-10000, 64093569 bytes)
+[+00:18.497] [mf] MFCreateSourceReaderFromByteStream -> shim reader 0x780432eb00 (16 NV12 frames + EOS)
+[+00:18.504] [spike] f364 dt=351.3ms pres=0.2ms sync=0 | gp=5(137.9ms) cp=0(0.0ms) susp=0(0.0ms)
+[+00:18.718] [spike] f365 dt=213.9ms pres=0.4ms sync=0 | gp=0(0.0ms) cp=0(0.0ms) susp=0(0.0ms)
+[+00:19.618] [mf] shim reader 0x780432eb00 delivering first sample (video, stream=0xfffffffe)
+[+00:19.637] [spike] f366 dt=919.2ms pres=0.2ms sync=0 | gp=0(0.0ms) cp=0(0.0ms) susp=0(0.0ms)
+[+00:20.357] [spike] f367 dt=719.3ms pres=588.5ms sync=0 | gp=16(715.4ms) cp=0(0.0ms) susp=0(0.0ms)
+[+00:20.461] [mf] shim reader 0x780432eb00 reached EOS after 17 samples
+[+00:20.534] [spike] f371 dt=61.7ms pres=46.2ms sync=0 | gp=0(0.0ms) cp=0(0.0ms) susp=0(0.0ms)
+[+00:20.591] [mf] IMFSourceReader::Release 0x780432eb00 destroyed (delivered 19 samples, decoded=0)
+[+00:20.637] [spike] f372 dt=103.1ms pres=0.2ms sync=0 | gp=0(0.0ms) cp=0(0.0ms) susp=0(0.0ms)
+[+00:20.818] [mf-codec] reader 0x780432f900: buffered 61.12 MiB from IStream (hdr=3026b275 '.f..')
+[+00:20.840] [mf-codec] reader 0x780432f900 setDataSourceFd failed (-10000, 64093569 bytes)
+[+00:20.858] [mf] MFCreateSourceReaderFromByteStream -> shim reader 0x780432f900 (16 NV12 frames + EOS)
+[+00:20.859] [spike] f376 dt=121.7ms pres=0.2ms sync=0 | gp=0(0.0ms) cp=0(0.0ms) susp=0(0.0ms)
+[+00:20.895] [mf] shim reader 0x780432f900 delivering first sample (video, stream=0xfffffffe)
+[+00:21.422] [spike] f389 dt=163.5ms pres=0.2ms sync=0 | gp=0(0.0ms) cp=0(0.0ms) susp=0(0.0ms)
+[+00:21.574] [spike] f390 dt=152.2ms pres=0.2ms sync=0 | gp=0(0.0ms) cp=0(0.0ms) susp=0(0.0ms)
+[+00:22.560] [spike] f418 dt=86.0ms pres=0.2ms sync=0 | gp=0(0.0ms) cp=0(0.0ms) susp=0(0.0ms)
+[+00:23.661] [stutter] 150f sync=0 p50=33.3 p95=152.2 p99=919.2 max=1652.6 ms | <20:0 20-30:3 30-45:134 45-80:2 80-150:3 >150:8 | gp=31(940ms) cp=0(0ms) susp=0(0ms)
+[+00:23.796] [xaudio2] last 10.0s: peak 0.409 frames 458752 (45.9kHz) cbs 448 q 0..5120 qlow 86 underruns 30
+[+00:24.751] [spike] f483 dt=57.4ms pres=0.3ms sync=0 | gp=0(0.0ms) cp=0(0.0ms) susp=0(0.0ms)
+[+00:28.297] [spike] f584 dt=236.6ms pres=0.2ms sync=0 | gp=0(0.0ms) cp=0(0.0ms) susp=0(0.0ms)
+[+00:28.353] [spike] f585 dt=56.2ms pres=0.1ms sync=0 | gp=0(0.0ms) cp=0(0.0ms) susp=0(0.0ms)
+[+00:28.669] [mf] IMFSourceReader::Release 0x780432f900 destroyed (delivered 15 samples, decoded=0)
+[+00:29.171] [spike] f586 dt=817.8ms pres=0.4ms sync=0 | gp=0(0.0ms) cp=0(0.0ms) susp=0(0.0ms)
+[+00:29.671] [stutter] 150f sync=0 p50=33.3 p95=33.8 p99=236.6 max=817.8 ms | <20:1 20-30:2 30-45:143 45-80:2 80-150:0 >150:2 | gp=0(0ms) cp=0(0ms) susp=0(0ms)
+[+00:29.671] [dxgi] 19.4 fps
+[+00:30.825] [sys] rss=2836MB swap=451MB threads=84 | jit=4638/35895 com=665247 | cpu_mhz=1300/1300/800
+[+00:30.825] [prof] 13500 active / 229493 total samples (35 live threads)
+[+00:30.825] [prof-thr] idx=11 tid=0x1030 active=5325/6511 (82%)
+[+00:30.825] [prof-thr] idx=13 tid=0x1034 active=1055/6511 (16%)
+[+00:30.826] [prof-thr] idx=14 tid=0x1038 active=861/6511 (13%)
+[+00:30.826] [prof-thr] idx=24 tid=0x1060 active=2252/6510 (35%)
+[+00:30.826] [prof-thr] idx=25 tid=0x1064 active=2078/6510 (32%)
+[+00:30.826] [prof]  35.0% 0xe5e36a90 COM method
+[+00:30.826] [prof]   8.8% 0x14220c187 
+[+00:30.826] [prof]   4.4% 0x142197011 
+[+00:30.826] [prof]   3.0% 0x142185e49 
+[+00:30.826] [prof]   2.9% 0x1422513ff 
+[+00:30.826] [prof]   2.4% 0xe5e30250 ReadFile
+[+00:30.826] [prof]   1.8% 0x142197741 
+[+00:30.826] [prof]   1.7% 0x1421862a3 
+[+00:30.826] [prof]   1.7% 0x1422033d4 
+[+00:30.826] [prof]   1.6% 0x14225527a 
+[+00:30.826] [prof]   1.6% 0x142185aa5 
+[+00:30.826] [prof]   1.4% 0xe5e33df0 STEAMREMOTESTORAGE_INTERFACE_VERSION013#13
+[+00:30.826] [prof]   1.3% 0x14219781a 
+[+00:30.826] [prof]   1.1% 0x14217e844 
+[+00:30.826] [prof]   0.9% 0x1422094cf 
+[+00:30.826] [prof-main]  23.9% 0x14217e844 
+[+00:30.826] [prof-main]  18.3% 0x14217b75f 
+[+00:30.826] [prof-main]  17.8% 0x14254d658 
+[+00:30.826] [prof-main]  13.8% 0x14225527a 
+[+00:30.826] [prof-main]   7.5% 0xe5e36a90 COM method
+[+00:30.826] [prof-main]   6.4% 0x1422550bd 
+[+00:30.826] [prof-main]   2.6% 0x1422553ba 
+[+00:30.826] [prof-main]   2.1% 0xe5e30668 D3D11CreateDevice
+[+00:30.826] [prof-main]   1.1% 0x1422513ff 
+[+00:30.826] [prof-main]   1.0% 0x1421f2e41 
+[+00:30.826] [prof-main]   0.6% 0x143d286e3 
+[+00:30.826] [prof-main]   0.5% 0x1421fa4b3 
+[+00:30.826] [prof-main]   0.5% 0xe5e30308 GetPrivateProfileStringW
+[+00:30.826] [prof-main]   0.5% 0x143cf00d9 
+[+00:30.826] [prof-main]   0.3% 0x1421d347c 
+[+00:33.857] [xaudio2] last 10.1s: peak 0.405 frames 453632 (45.1kHz) cbs 443 q 0..5120 qlow 100 underruns 0
+[+00:35.812] [dxvk] hp: Qualcomm Adreno guard skipping mega compute shader CS_a2cc255d99fa26ae28ebc3d16dd4f071f712f4d2 (9832 B)
+[+00:35.812] [spike] f684 dt=3407.3ms pres=0.1ms sync=0 | gp=0(0.0ms) cp=0(0.0ms) susp=0(0.0ms)
+[+00:35.812] [dxvk] hp: Qualcomm Adreno guard skipping mega compute shader CS_9e3c9cdbf2bc1da432251fe7f309f4fe9b49cc4b (27424 B)
+[+00:35.812] [dxvk] hp: Qualcomm Adreno guard skipping mega compute shader CS_b1ab5317901b2cebfeae7d08116d6daeee6386b9 (32736 B)
+[+00:35.812] [dxvk] hp: Qualcomm Adreno guard skipping mega compute shader CS_8dc0bcceca79127cf71c971b54b48c0b2d4e072c (29860 B)
+[+00:35.812] [dxvk] hp: Qualcomm Adreno guard skipping mega compute shader CS_8cc1cd45d0ad80e3edaf1f0b5129125b5deafc79 (31152 B)
+[+00:35.812] [dxvk] hp: Qualcomm Adreno guard skipping mega compute shader CS_0b7cbbb9f0485353236978a4289f4754de88ba27 (7012 B)
+[+00:36.093] [dxvk] hp: Qualcomm Adreno guard skipping mega compute shader CS_0c81952213c8057b00d48b30ed65761a42c82658 (7548 B)
+[+00:36.093] [dxvk] hp: Qualcomm Adreno guard skipping mega compute shader CS_06d0c6a73041adb2b73969a5fc21ba803e3fa7a7 (5952 B)
+[+00:36.093] [dxvk] hp: Qualcomm Adreno guard skipping mega compute shader CS_c32c45fbdf30d7e7d82cc5cf5107c7a1a654ec55 (3748 B)
+[+00:36.093] [dxvk] hp: Qualcomm Adreno guard skipping mega compute shader CS_d78feea90d687f140129aede1ec27d7d7754c03b (2372 B)
+[+00:36.093] [dxvk] hp: Qualcomm Adreno guard skipping mega compute shader CS_4b7aee9c71046d87b606e8051f5b06d6eaddc4c2 (6428 B)
+[+00:36.093] [dxvk] hp: Qualcomm Adreno guard skipping mega compute shader CS_c01e2825b2d4de251e948a82693730bad84561bc (5632 B)
+[+00:36.093] [dxvk] hp: Qualcomm Adreno guard skipping mega compute shader CS_a42c4a52d5607d51824cd3f6e315c1efe794cb8e (11844 B)
+[+00:36.093] [dxvk] hp: Qualcomm Adreno guard skipping mega compute shader CS_c5204351c47350889450a2f55dfd50852260b9f7 (7912 B)
+[+00:36.094] [spike] f685 dt=282.6ms pres=0.2ms sync=0 | gp=2(9.3ms) cp=0(0.0ms) susp=0(0.0ms)
+[+00:36.095] [dxvk] hp: Qualcomm Adreno guard skipping mega compute shader CS_cc126782d813275ea8c40201261b91e4e2d8e673 (117960 B)
+[+00:36.095] [dxvk] hp: Qualcomm Adreno guard skipping mega compute shader CS_6cae346beca7f8b6dba84c6152bd75d4f6d9d978 (988 B)
+[+00:36.095] [dxvk] hp: Qualcomm Adreno guard skipping mega compute shader CS_d6bd623e41ea6cf3f5ea9cb2199
